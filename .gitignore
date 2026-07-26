@@ -1,0 +1,14 @@
+# Compiled Java class files
+*.class
+
+# VS Code settings
+.vscode/
+
+# Build folders
+bin/
+out/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
