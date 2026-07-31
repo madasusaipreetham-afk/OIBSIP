@@ -1,10 +1,10 @@
-# 🎯 Number Guessing Game
+#  Number Guessing Game
 
 ## Oasis Infobyte Java Development Internship
 
 ### Task 2 – Number Guessing Game
 
-## 📌 Project Description
+##  Project Description
 
 This is a Java console-based Number Guessing Game developed as part of the Oasis Infobyte Java Development Internship.
 
@@ -12,7 +12,7 @@ The system generates a random number between **1 and 100**, and the player has *
 
 ---
 
-## 🚀 Features
+##  Features
 
 - Random number generation (1–100)
 - User input using Scanner
@@ -25,7 +25,7 @@ The system generates a random number between **1 and 100**, and the player has *
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 - Java
 - VS Code
@@ -33,7 +33,7 @@ The system generates a random number between **1 and 100**, and the player has *
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 NumberGuessingGame/
@@ -49,7 +49,7 @@ NumberGuessingGame/
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 ### Compile
 
@@ -65,7 +65,7 @@ java -cp src Main
 
 ---
 
-## 📷 Sample Output
+##  Sample Output
 
 ```
 ====================================
@@ -90,7 +90,7 @@ You guessed the correct number.
 
 ---
 
-## 📖 Concepts Used
+##  Concepts Used
 
 - Classes and Objects
 - Constructors
@@ -103,7 +103,7 @@ You guessed the correct number.
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Your Name**
 
@@ -113,6 +113,6 @@ Oasis Infobyte Internship
 
 ---
 
-## 📄 License
+##  License
 
 This project is developed for educational and internship purposes.
